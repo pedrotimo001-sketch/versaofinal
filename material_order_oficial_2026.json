@@ -1,0 +1,941 @@
+{
+  "fonte": "Planilha Orçamento - 2026 rev.01 - aba JIRAU",
+  "itens": [
+    {
+      "codigo": "990",
+      "descricao": "AFASTADOR C/50/75 M"
+    },
+    {
+      "codigo": "7625",
+      "descricao": "AFASTADOR DE TELA"
+    },
+    {
+      "codigo": "2992",
+      "descricao": "AFASTADOR ESPECIAL"
+    },
+    {
+      "codigo": "7218",
+      "descricao": "ALONGADOR DE ESCORA"
+    },
+    {
+      "codigo": "7404",
+      "descricao": "ALONGADOR DE QT C/0,30 CM"
+    },
+    {
+      "codigo": "7390",
+      "descricao": "ALONGADOR DE QT C/0,40 CM"
+    },
+    {
+      "codigo": "7633",
+      "descricao": "ALONGADOR DE QT C/0,50 MT"
+    },
+    {
+      "codigo": "2615",
+      "descricao": "APARALIXO DE VJ"
+    },
+    {
+      "codigo": "7196",
+      "descricao": "APARALIXO METALON PRIMARIO"
+    },
+    {
+      "codigo": "7200",
+      "descricao": "APARALIXO METALON SECUNDARIO"
+    },
+    {
+      "codigo": "2976",
+      "descricao": "APARALIXO TUBULAR"
+    },
+    {
+      "codigo": "6980",
+      "descricao": "APOIO MAO FRANCESA C/0,70 MT"
+    },
+    {
+      "codigo": "7005",
+      "descricao": "APOIO MAO FRANCESA C/1,00 MT"
+    },
+    {
+      "codigo": "4502",
+      "descricao": "APRUMADOR DE PILAR C/3,0 M"
+    },
+    {
+      "codigo": "7684",
+      "descricao": "APRUMADOR DE PILAR C/4,0 M"
+    },
+    {
+      "codigo": "5525",
+      "descricao": "ARCO GUARDA CORPO P/ QTM"
+    },
+    {
+      "codigo": "7579",
+      "descricao": "BARRA DE ANCORAGEM C/0,40 M"
+    },
+    {
+      "codigo": "2224",
+      "descricao": "BARRA DE ANCORAGEM C/0,75 M"
+    },
+    {
+      "codigo": "6165",
+      "descricao": "BARRA DE ANCORAGEM C/0,80 M"
+    },
+    {
+      "codigo": "1201",
+      "descricao": "BARRA DE ANCORAGEM C/1,00 M"
+    },
+    {
+      "codigo": "6173",
+      "descricao": "BARRA DE ANCORAGEM C/1,20 M"
+    },
+    {
+      "codigo": "2712",
+      "descricao": "BARRA DE ANCORAGEM C/1,50 M"
+    },
+    {
+      "codigo": "6157",
+      "descricao": "BARRA DE ANCORAGEM C/1,80 M"
+    },
+    {
+      "codigo": "2968",
+      "descricao": "BARRA DE ANCORAGEM C/2,00 M"
+    },
+    {
+      "codigo": "6343",
+      "descricao": "BARRA DE ANCORAGEM C/2,20 M"
+    },
+    {
+      "codigo": "2330",
+      "descricao": "BARRA DE ANCORAGEM C/2,50 M"
+    },
+    {
+      "codigo": "2333",
+      "descricao": "BARRA DE ANCORAGEM C/3,00 M"
+    },
+    {
+      "codigo": "6378",
+      "descricao": "BARRA DE ANCORAGEM C/3,20 M"
+    },
+    {
+      "codigo": "6381",
+      "descricao": "BARRA DE ANCORAGEM C/3,50 M"
+    },
+    {
+      "codigo": "6384",
+      "descricao": "BARRA DE ANCORAGEM C/4,00 M"
+    },
+    {
+      "codigo": "7234",
+      "descricao": "BARRA DE ANCORAGEM C/4,50 M"
+    },
+    {
+      "codigo": "7235",
+      "descricao": "BARRA DE ANCORAGEM C/5,00 M"
+    },
+    {
+      "codigo": "7238",
+      "descricao": "BARRA DE ANCORAGEM C/5,50 M"
+    },
+    {
+      "codigo": "7241",
+      "descricao": "BARRA DE ANCORAGEM C/6,00 M"
+    },
+    {
+      "codigo": "3506",
+      "descricao": "BARRA DE ANCORAGEM P/APAR.DE VJ"
+    },
+    {
+      "codigo": "2836",
+      "descricao": "BASE DUPLA"
+    },
+    {
+      "codigo": "7552",
+      "descricao": "BASE DUPLA C/ 0,50 MT"
+    },
+    {
+      "codigo": "7544",
+      "descricao": "BASE P/POSTE GUARDA CORPO PERIF C/F"
+    },
+    {
+      "codigo": "280",
+      "descricao": "BRACADEIRA FIXA 42"
+    },
+    {
+      "codigo": "6548",
+      "descricao": "BRACADEIRA FX M 48"
+    },
+    {
+      "codigo": "6556",
+      "descricao": "BRACADEIRA GIRAT. M 48"
+    },
+    {
+      "codigo": "299",
+      "descricao": "BRACADEIRA GIRATORIA 42"
+    },
+    {
+      "codigo": "4774",
+      "descricao": "CABECA DE REESCORAMENTO"
+    },
+    {
+      "codigo": "7820",
+      "descricao": "CABO DE ACO P/AMARRACAO C/10,0 MT"
+    },
+    {
+      "codigo": "5487",
+      "descricao": "CABO DE ACO P/AMARRACAO C/20 M"
+    },
+    {
+      "codigo": "4260",
+      "descricao": "CABO DE ACO P/AMARRACAO C/30 M"
+    },
+    {
+      "codigo": "3484",
+      "descricao": "CABO DE ACO P/AMARRACAO C/40 M"
+    },
+    {
+      "codigo": "2283",
+      "descricao": "CABO DE ACO P/AMARRACAO C/50 M"
+    },
+    {
+      "codigo": "7161",
+      "descricao": "CACAMBA EVITA PERDA"
+    },
+    {
+      "codigo": "2720",
+      "descricao": "CANTONEIRA DE LIGACAO C/0,50 M"
+    },
+    {
+      "codigo": "3107",
+      "descricao": "CANTONEIRA DE LIGACAO C/1,00 M"
+    },
+    {
+      "codigo": "2828",
+      "descricao": "CHAPA P/BARRA ANCORAGEM"
+    },
+    {
+      "codigo": "5991",
+      "descricao": "COMPENSADO DE MADEIRA"
+    },
+    {
+      "codigo": "2747",
+      "descricao": "CONTRA PINO"
+    },
+    {
+      "codigo": "5550",
+      "descricao": "CONTRA-PESO DE ESTRUTURA C/38KG"
+    },
+    {
+      "codigo": "5568",
+      "descricao": "CONTRA-PESO DE ESTRUTURA C/54KG"
+    },
+    {
+      "codigo": "7056",
+      "descricao": "CONTRAVENTO P/ANDAIME C/2,00 MT"
+    },
+    {
+      "codigo": "353",
+      "descricao": "DH 1,0 X 1,5 (1,79 M) AZUL"
+    },
+    {
+      "codigo": "7072",
+      "descricao": "DH 1,0 X 1,5 (1,79 M) LARANJA"
+    },
+    {
+      "codigo": "361",
+      "descricao": "DH 1,0 X 2,0 (2,25 M) VERMELHO"
+    },
+    {
+      "codigo": "370",
+      "descricao": "DH 1,5 X 1,5 (2,14 M) VERDE"
+    },
+    {
+      "codigo": "388",
+      "descricao": "DH 1,5 X 2,0 (2,25 M) AMARELO"
+    },
+    {
+      "codigo": "183",
+      "descricao": "DX 1,0 A (1,44 M)"
+    },
+    {
+      "codigo": "2704",
+      "descricao": "DX 1,0 BC (1,23 M)"
+    },
+    {
+      "codigo": "175",
+      "descricao": "DX 1,5 A (1,88 M)"
+    },
+    {
+      "codigo": "191",
+      "descricao": "DX 1,5 BC (1,71 M)"
+    },
+    {
+      "codigo": "205",
+      "descricao": "DX 2,0 A (2,33 M)"
+    },
+    {
+      "codigo": "1090",
+      "descricao": "DX 2,0 BC (2,19 M)"
+    },
+    {
+      "codigo": "6963",
+      "descricao": "ESCADA P/ALCAPAO C/2,0 MT"
+    },
+    {
+      "codigo": "7943",
+      "descricao": "ESCADA PARA ALCAPAO C/1,5 MT"
+    },
+    {
+      "codigo": "2666",
+      "descricao": "ESCORA EXTRA C/4,30M"
+    },
+    {
+      "codigo": "981",
+      "descricao": "ESCORA STANDARD"
+    },
+    {
+      "codigo": "6912",
+      "descricao": "ESCORA EXTRA ESPECIAL C/6,00M"
+    },
+    {
+      "codigo": "2453",
+      "descricao": "ESPIGA P/ESCORA EXTRA"
+    },
+    {
+      "codigo": "5533",
+      "descricao": "ESTRADO C/ 1,50 M"
+    },
+    {
+      "codigo": "1996",
+      "descricao": "ESTRADO C/ 2,00 M"
+    },
+    {
+      "codigo": "7013",
+      "descricao": "FECHAMENTO P/PISO C/1,0 MT"
+    },
+    {
+      "codigo": "7021",
+      "descricao": "FECHAMENTO P/PISO C/1,50 MT"
+    },
+    {
+      "codigo": "7030",
+      "descricao": "FECHAMENTO P/PISO C/2,0 MT"
+    },
+    {
+      "codigo": "922",
+      "descricao": "FUEIRO"
+    },
+    {
+      "codigo": "2003",
+      "descricao": "FUEIRO P/ ESTRADO"
+    },
+    {
+      "codigo": "7145",
+      "descricao": "GUARDA-CORPO DE 1,0 M P/FACHADEIRO"
+    },
+    {
+      "codigo": "1775",
+      "descricao": "GUARDA-CORPO DE 1,5 M P/FACHADEIRO"
+    },
+    {
+      "codigo": "1562",
+      "descricao": "GUARDA-CORPO DE 2,0 M P/FACHADEIRO"
+    },
+    {
+      "codigo": "1910",
+      "descricao": "MAO FRANCESA C/0,40 M"
+    },
+    {
+      "codigo": "2240",
+      "descricao": "MAO FRANCESA C/0,70 M"
+    },
+    {
+      "codigo": "2461",
+      "descricao": "MAO FRANCESA C/1,00 M"
+    },
+    {
+      "codigo": "1911",
+      "descricao": "MAO FRANCESA P/GUARDA CORPO C/0,40 M"
+    },
+    {
+      "codigo": "1915",
+      "descricao": "MAO FRANCESA P/GUARDA CORPO C/0,70 M"
+    },
+    {
+      "codigo": "6840",
+      "descricao": "MAO FRANCESA P/GUARDA CORPO C/1,00 M"
+    },
+    {
+      "codigo": "7919",
+      "descricao": "MEIA CHAPA COMPENSADO 0,55 X 2,20"
+    },
+    {
+      "codigo": "337",
+      "descricao": "PAU DE CARGA"
+    },
+    {
+      "codigo": "6998",
+      "descricao": "PISO C/ALCAPAO"
+    },
+    {
+      "codigo": "6947",
+      "descricao": "PISO MET P/AND C/1,50 MT SEM FURO"
+    },
+    {
+      "codigo": "6955",
+      "descricao": "PISO MET P/AND C/2,0 MT SEM FURO"
+    },
+    {
+      "codigo": "7382",
+      "descricao": "PISO MET. P/ANDAIME C/1,0 M SEM FURO"
+    },
+    {
+      "codigo": "7048",
+      "descricao": "PISO METALICO P/ANDAIME C/1,00 MT"
+    },
+    {
+      "codigo": "6866",
+      "descricao": "PISO METALICO P/ANDAIME C/1,50 MT"
+    },
+    {
+      "codigo": "6831",
+      "descricao": "PISO METALICO P/ANDAIME C/2,0 MT"
+    },
+    {
+      "codigo": "1155",
+      "descricao": "PLACA JIRAU"
+    },
+    {
+      "codigo": "5509",
+      "descricao": "PLACA PEDESTRE JIRAU"
+    },
+    {
+      "codigo": "1210",
+      "descricao": "PORCA P/BARRA DE ANCORAGEM"
+    },
+    {
+      "codigo": "6971",
+      "descricao": "POSTE DE GUARDA CORPO C/1,50 MT"
+    },
+    {
+      "codigo": "7439",
+      "descricao": "POSTE GUARDA-CORPO DE PERIFERIA"
+    },
+    {
+      "codigo": "6270",
+      "descricao": "POSTE GUARDA-CORPO P/ M.F."
+    },
+    {
+      "codigo": "6289",
+      "descricao": "POSTE GUARDA-CORPO P/ VJ"
+    },
+    {
+      "codigo": "3697",
+      "descricao": "PRANCHA C/ 1,50 M"
+    },
+    {
+      "codigo": "3034",
+      "descricao": "PRANCHA C/ 2,00 M"
+    },
+    {
+      "codigo": "3093",
+      "descricao": "PRANCHA C/ 2,50 M"
+    },
+    {
+      "codigo": "3115",
+      "descricao": "PRANCHA C/ 3,00 M"
+    },
+    {
+      "codigo": "3298",
+      "descricao": "PRANCHA C/ 3,50 M"
+    },
+    {
+      "codigo": "3182",
+      "descricao": "PRANCHA C/ 4,00 M"
+    },
+    {
+      "codigo": "4081",
+      "descricao": "PRANCHA C/ 4,50 M"
+    },
+    {
+      "codigo": "116",
+      "descricao": "QT 1,0 A (1,00 X 1,50 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "117",
+      "descricao": "QT 1,0 A (1,00 X 1,50 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "1651",
+      "descricao": "QT 1,0 B (1,00 X 1,25 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "1652",
+      "descricao": "QT 1,0 B (1,00 X 1,25 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "167",
+      "descricao": "QT 1,0 C (1,00 X 1,00 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "168",
+      "descricao": "QT 1,0 C (1,00 X 1,00 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "124",
+      "descricao": "QT 1,5 A (1,50 X 1,50 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "125",
+      "descricao": "QT 1,5 A (1,50 X 1,50 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "1724",
+      "descricao": "QT 1,5 B (1,50 X 1,25 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "1725",
+      "descricao": "QT 1,5 B (1,50 X 1,25 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "1082",
+      "descricao": "QT 1,5 C (1,50 X 1,00 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "1083",
+      "descricao": "QT 1,5 C (1,50 X 1,00 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "2895",
+      "descricao": "QTD (1,00 X 1,75 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "2896",
+      "descricao": "QTD (1,00 X 1,75 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "132",
+      "descricao": "QTE (1,00 X 2,00 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "133",
+      "descricao": "QTE (1,00 X 2,00 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "6858",
+      "descricao": "QTE P/PISO C/ FUEIRO"
+    },
+    {
+      "codigo": "6859",
+      "descricao": "QTE P/PISO S/ FUEIRO"
+    },
+    {
+      "codigo": "140",
+      "descricao": "QTF (1,00 X 2,00 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "141",
+      "descricao": "QTF (1,00 X 2,00 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "1414",
+      "descricao": "QTM (1,00 X 2,00 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "1415",
+      "descricao": "QTM (1,00 X 2,00 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "1643",
+      "descricao": "QTP (1,00 X 2,00 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "1644",
+      "descricao": "QTP (1,00 X 2,00 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "159",
+      "descricao": "QTW (1,50 X 2,25 M) C/ FUEIRO"
+    },
+    {
+      "codigo": "160",
+      "descricao": "QTW (1,50 X 2,25 M) S/ FUEIRO"
+    },
+    {
+      "codigo": "7617",
+      "descricao": "QUADRO DE PERIFERIA C/1,5 M"
+    },
+    {
+      "codigo": "7706",
+      "descricao": "QUADRO DE PERIFERIA C/2,0 M"
+    },
+    {
+      "codigo": "5274",
+      "descricao": "REGUA CORRIDA C/0,10 M"
+    },
+    {
+      "codigo": "5282",
+      "descricao": "REGUA CORRIDA C/0,15 M"
+    },
+    {
+      "codigo": "5266",
+      "descricao": "REGUA CORRIDA C/0,20 M"
+    },
+    {
+      "codigo": "4839",
+      "descricao": "REGUA CORRIDA C/0,40 M"
+    },
+    {
+      "codigo": "4782",
+      "descricao": "REGUA CORRIDA C/0,80 M"
+    },
+    {
+      "codigo": "4790",
+      "descricao": "REGUA CORRIDA C/1,20 M"
+    },
+    {
+      "codigo": "4847",
+      "descricao": "REGUA CORRIDA C/1,60 M"
+    },
+    {
+      "codigo": "7153",
+      "descricao": "REGUA CORRIDA C/2,00 M"
+    },
+    {
+      "codigo": "4804",
+      "descricao": "REGUA CORRIDA C/2,40 M"
+    },
+    {
+      "codigo": "5118",
+      "descricao": "REGUA RE C/0,325 M"
+    },
+    {
+      "codigo": "4731",
+      "descricao": "REGUA RE C/0,400 M"
+    },
+    {
+      "codigo": "4740",
+      "descricao": "REGUA RE C/0,650 M"
+    },
+    {
+      "codigo": "4758",
+      "descricao": "REGUA RE C/0,725 M"
+    },
+    {
+      "codigo": "4855",
+      "descricao": "REGUA RE C/1,125 M"
+    },
+    {
+      "codigo": "4766",
+      "descricao": "REGUA RE C/1,450 M"
+    },
+    {
+      "codigo": "7064",
+      "descricao": "RODAPE C/1,00 MT"
+    },
+    {
+      "codigo": "6882",
+      "descricao": "RODAPE C/1,50 MT"
+    },
+    {
+      "codigo": "6874",
+      "descricao": "RODAPE C/2,0 MT"
+    },
+    {
+      "codigo": "7412",
+      "descricao": "RODAPE C/2,0 MT MADEIRA"
+    },
+    {
+      "codigo": "272",
+      "descricao": "RODIZIO DE BORRACHA"
+    },
+    {
+      "codigo": "264",
+      "descricao": "RODIZIO DE FERRO"
+    },
+    {
+      "codigo": "230",
+      "descricao": "SAPATA AJUSTAVEL"
+    },
+    {
+      "codigo": "3530",
+      "descricao": "SAPATA AJUSTAVEL ALONGADA 0,30 M"
+    },
+    {
+      "codigo": "4642",
+      "descricao": "SAPATA AJUSTAVEL ALONGADA 0,50 M"
+    },
+    {
+      "codigo": "221",
+      "descricao": "SAPATA FIXA"
+    },
+    {
+      "codigo": "2119",
+      "descricao": "SUPORTE \"T\""
+    },
+    {
+      "codigo": "256",
+      "descricao": "SUPORTE \"U\" AJUSTAVEL DUPLO"
+    },
+    {
+      "codigo": "7170",
+      "descricao": "SUPORTE \"U\" AJUSTAVEL DUPLO ESPECIAL"
+    },
+    {
+      "codigo": "248",
+      "descricao": "SUPORTE \"U\" AJUSTAVEL SIMPLES"
+    },
+    {
+      "codigo": "2690",
+      "descricao": "SUPORTE \"U\" FIXO SIMPLES"
+    },
+    {
+      "codigo": "5100",
+      "descricao": "TRELICA C/ 3,0 M"
+    },
+    {
+      "codigo": "4626",
+      "descricao": "TRELICA C/ 4,0 M"
+    },
+    {
+      "codigo": "1678",
+      "descricao": "TRELICA C/ 6,0 M"
+    },
+    {
+      "codigo": "2682",
+      "descricao": "TRELICA C/ 9,0 M"
+    },
+    {
+      "codigo": "7420",
+      "descricao": "TRELICA C/2,4 MT"
+    },
+    {
+      "codigo": "310",
+      "descricao": "TRELICA DE ENCAIXE C/3,00 M"
+    },
+    {
+      "codigo": "329",
+      "descricao": "TRELICA DE ENCAIXE C/4,00 M"
+    },
+    {
+      "codigo": "604",
+      "descricao": "TRIPE"
+    },
+    {
+      "codigo": "7927",
+      "descricao": "TUBO AMARRACAO C/0,25 M"
+    },
+    {
+      "codigo": "914",
+      "descricao": "TUBO AMARRACAO C/0,50 M"
+    },
+    {
+      "codigo": "7935",
+      "descricao": "TUBO AMARRACAO C/0,75 M"
+    },
+    {
+      "codigo": "400",
+      "descricao": "TUBO AMARRACAO C/1,00 M"
+    },
+    {
+      "codigo": "426",
+      "descricao": "TUBO AMARRACAO C/1,50 M"
+    },
+    {
+      "codigo": "442",
+      "descricao": "TUBO AMARRACAO C/2,00 M"
+    },
+    {
+      "codigo": "450",
+      "descricao": "TUBO AMARRACAO C/2,50 M"
+    },
+    {
+      "codigo": "469",
+      "descricao": "TUBO AMARRACAO C/3,00 M"
+    },
+    {
+      "codigo": "477",
+      "descricao": "TUBO AMARRACAO C/3,50 M"
+    },
+    {
+      "codigo": "485",
+      "descricao": "TUBO AMARRACAO C/4,00 M"
+    },
+    {
+      "codigo": "493",
+      "descricao": "TUBO AMARRACAO C/4,50 M"
+    },
+    {
+      "codigo": "507",
+      "descricao": "TUBO AMARRACAO C/5,00 M"
+    },
+    {
+      "codigo": "4960",
+      "descricao": "TUBO AMARRACAO C/5,50 M"
+    },
+    {
+      "codigo": "515",
+      "descricao": "TUBO AMARRACAO C/6,00 M"
+    },
+    {
+      "codigo": "7636",
+      "descricao": "VIGA \"I\" C/ 1,0M"
+    },
+    {
+      "codigo": "7638",
+      "descricao": "VIGA \"I\" C/ 1,5M"
+    },
+    {
+      "codigo": "7639",
+      "descricao": "VIGA \"I\" C/ 2,0M"
+    },
+    {
+      "codigo": "7640",
+      "descricao": "VIGA \"I\" C/ 2,5M"
+    },
+    {
+      "codigo": "7641",
+      "descricao": "VIGA \"I\" C/ 3,0M"
+    },
+    {
+      "codigo": "7645",
+      "descricao": "VIGA \"I\" C/ 3,5M"
+    },
+    {
+      "codigo": "7650",
+      "descricao": "VIGA \"I\" C/ 4,0M"
+    },
+    {
+      "codigo": "7692",
+      "descricao": "VIGA \"I\" C/ 4,5M"
+    },
+    {
+      "codigo": "7658",
+      "descricao": "VIGA \"I\" C/ 5,0M"
+    },
+    {
+      "codigo": "7662",
+      "descricao": "VIGA \"I\" C/ 5,5M"
+    },
+    {
+      "codigo": "7668",
+      "descricao": "VIGA \"I\" C/ 6,0M"
+    },
+    {
+      "codigo": "2321",
+      "descricao": "VJ 2 C/1,00 M"
+    },
+    {
+      "codigo": "6351",
+      "descricao": "VJ 2 C/1,00 M VAZADA"
+    },
+    {
+      "codigo": "2470",
+      "descricao": "VJ 2 C/1,50 M"
+    },
+    {
+      "codigo": "6360",
+      "descricao": "VJ 2 C/1,50 M VAZADA"
+    },
+    {
+      "codigo": "5339",
+      "descricao": "VJ 2 C/2,00 M"
+    },
+    {
+      "codigo": "5347",
+      "descricao": "VJ 2 C/2,50 M"
+    },
+    {
+      "codigo": "5355",
+      "descricao": "VJ 2 C/3,00 M"
+    },
+    {
+      "codigo": "5460",
+      "descricao": "VJ 2 C/3,50 M"
+    },
+    {
+      "codigo": "4545",
+      "descricao": "VJ 3 C/1,50 M"
+    },
+    {
+      "codigo": "1180",
+      "descricao": "VJ 3 C/1,50 M VAZADA"
+    },
+    {
+      "codigo": "965",
+      "descricao": "VJ 3 C/2,00 M"
+    },
+    {
+      "codigo": "4537",
+      "descricao": "VJ 3 C/2,00 M VAZADA"
+    },
+    {
+      "codigo": "540",
+      "descricao": "VJ 3 C/2,50 M"
+    },
+    {
+      "codigo": "4553",
+      "descricao": "VJ 3 C/2,50 M VAZADA"
+    },
+    {
+      "codigo": "973",
+      "descricao": "VJ 3 C/3,00 M"
+    },
+    {
+      "codigo": "4561",
+      "descricao": "VJ 3 C/3,00 M VAZADA"
+    },
+    {
+      "codigo": "566",
+      "descricao": "VJ 3 C/3,50 M"
+    },
+    {
+      "codigo": "4570",
+      "descricao": "VJ 3 C/3,50 M VAZADA"
+    },
+    {
+      "codigo": "574",
+      "descricao": "VJ 3 C/4,00 M"
+    },
+    {
+      "codigo": "4588",
+      "descricao": "VJ 3 C/4,00 M VAZADA"
+    },
+    {
+      "codigo": "1279",
+      "descricao": "VJ 3 C/4,50 M"
+    },
+    {
+      "codigo": "4596",
+      "descricao": "VJ 3 C/4,50 M VAZADA"
+    },
+    {
+      "codigo": "1139",
+      "descricao": "VJ 5 C/2,00 M"
+    },
+    {
+      "codigo": "930",
+      "descricao": "VJ 5 C/2,50 M"
+    },
+    {
+      "codigo": "1171",
+      "descricao": "VJ 5 C/3,00 M"
+    },
+    {
+      "codigo": "949",
+      "descricao": "VJ 5 C/3,50 M"
+    },
+    {
+      "codigo": "620",
+      "descricao": "VJ 5 C/4,00 M"
+    },
+    {
+      "codigo": "957",
+      "descricao": "VJ 5 C/4,50 M"
+    },
+    {
+      "codigo": "3301",
+      "descricao": "VJ 5 C/5,00 M"
+    },
+    {
+      "codigo": "3158",
+      "descricao": "VJ 5 C/6,00 M"
+    }
+  ]
+}

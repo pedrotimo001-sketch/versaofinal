@@ -1,0 +1,18 @@
+JIRAU ENTERPRISE V12.4 — CORREÇÃO DA ORDEM E COLAGEM
+
+Problema identificado:
+- O banco SQLite carregava materiais com ORDER BY codigo.
+- Como os códigos eram tratados como texto, 1082 aparecia antes de 990.
+- O salvamento do editor associava as quantidades pela posição visual da linha.
+
+Correções:
+1. Materiais agora são carregados por ordem de inserção (rowid).
+2. A ordem oficial completa da aba JIRAU foi incorporada em material_order_oficial_2026.json.
+3. Botão "Restaurar ordem oficial" incluído na tela de Índices.
+4. Cada linha do editor possui ID interno oculto.
+5. O salvamento associa valores pelo ID do material, não pela posição da linha.
+6. A importação de materiais continua preservando a ordem original do arquivo.
+
+Validação:
+- 13 testes automatizados aprovados.
+- Ordem inicial oficial validada: 990, 7625, 2992, 7218, 7404...
